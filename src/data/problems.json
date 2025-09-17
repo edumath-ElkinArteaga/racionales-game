@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Resuelve: (1/2)x = 4",
+    "answer": 8,
+    "hint": "Multiplica ambos lados por 2 para eliminar la fracción"
+  },
+  {
+    "question": "Resuelve: 3x + 5 = 11",
+    "answer": 2,
+    "hint": "Resta 5 de ambos lados, luego divide por 3"
+  },
+  {
+    "question": "Resuelve: (3/4)x - 2 = 1",
+    "answer": 4,
+    "hint": "Suma 2 a ambos lados, luego multiplica por 4/3"
+  },
+  {
+    "question": "Resuelve: 5x/2 = 10",
+    "answer": 4,
+    "hint": "Multiplica ambos lados por 2, luego divide por 5"
+  },
+  {
+    "question": "Resuelve: (2/3)x + 4 = 10",
+    "answer": 9,
+    "hint": "Resta 4 de ambos lados, luego multiplica por 3/2"
+  },
+  {
+    "question": "Resuelve: 7x - 3 = 18",
+    "answer": 3,
+    "hint": "Suma 3 a ambos lados, luego divide por 7"
+  },
+  {
+    "question": "Resuelve: (5/2)x + 1 = 11",
+    "answer": 4,
+    "hint": "Resta 1 de ambos lados, luego multiplica por 2/5"
+  },
+  {
+    "question": "Resuelve: (3/5)x - 2 = 1",
+    "answer": 5,
+    "hint": "Suma 2 a ambos lados, luego multiplica por 5/3"
+  },
+  {
+    "question": "Resuelve: (4/7)x + 3 = 7",
+    "answer": 7,
+    "hint": "Resta 3 de ambos lados, luego multiplica por 7/4"
+  },
+  {
+    "question": "Resuelve: (6/5)x - 4 = 8",
+    "answer": 10,
+    "hint": "Suma 4 a ambos lados, luego multiplica por 5/6"
+  }
+]
